@@ -3,100 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Healthy Life — simple nutrition, fitness, recipes and everyday wellness tips.">
-<title>Healthy Life | Eat Well. Move More. Live Better.</title>
+<meta name="description" content="Healthy Foods Around the World — discover traditional foods, ingredients and their nutritional benefits.">
+<title>Healthy Foods Around the World | Healthy Life</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site-header">
+<header>
   <div class="container nav">
-    <a class="logo" href="#home"><span>♥</span> Healthy Life</a>
-    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <a class="logo" href="index.html"><span>♥</span> Healthy Life</a>
+    <button class="menu-btn" aria-label="Open navigation">☰</button>
     <nav>
-      <a href="#home">Home</a><a href="#nutrition">Nutrition</a><a href="#fitness">Fitness</a>
-      <a href="#recipes">Recipes</a><a href="#blog">Blog</a><a href="#about">About</a>
+      <a href="#foods">Foods</a>
+      <a href="#countries">Countries</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#articles">Articles</a>
+      <a href="#about">About</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section id="home" class="hero">
+<section class="hero">
   <div class="container hero-grid">
     <div>
-      <p class="eyebrow">YOUR EVERYDAY WELLNESS GUIDE</p>
-      <h1>Small habits.<br><em>Big difference.</em></h1>
-      <p class="hero-copy">Simple, practical ideas for eating better, moving more and building a healthier life — without complicated rules.</p>
-      <div class="hero-actions"><a class="btn primary" href="#recipes">Explore healthy recipes</a><a class="text-link" href="#blog">Read the latest →</a></div>
-      <div class="trust"><span>✓ Simple advice</span><span>✓ Everyday ingredients</span><span>✓ Sustainable habits</span></div>
+      <p class="eyebrow">FOOD • CULTURE • NUTRITION</p>
+      <h1>Discover the <em>healthy side</em> of food around the world.</h1>
+      <p class="lead">Explore traditional dishes from different countries, understand the ingredients behind them, and learn what makes each food nutritionally interesting.</p>
+      <div class="actions"><a class="btn" href="#foods">Explore foods</a><a class="outline" href="#ingredients">Explore ingredients →</a></div>
     </div>
-    <div class="hero-card">
-      <div class="bowl">🥗</div><span class="tag">TODAY'S HEALTHY PLATE</span>
-      <h3>Build a balanced meal</h3>
-      <p>½ vegetables & fruit · ¼ protein · ¼ whole grains</p>
-      <div class="plate-bar"><i></i><i></i><i></i></div>
+    <div class="hero-food">
+      <div class="food-orbit">🥗</div>
+      <div class="mini mini1">🥑</div><div class="mini mini2">🍅</div><div class="mini mini3">🫘</div>
+      <div class="hero-note"><b>One dish.</b><br>Many ingredients. Many stories.</div>
     </div>
   </div>
 </section>
 
-<section class="stats">
-  <div class="container stats-grid"><div><strong>01</strong><span>Eat nourishing food</span></div><div><strong>02</strong><span>Move your body</span></div><div><strong>03</strong><span>Rest & recover</span></div><div><strong>04</strong><span>Repeat consistently</span></div></div>
-</section>
-
-<section id="nutrition" class="section">
+<section id="foods" class="section">
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow">NUTRITION</p><h2>Make healthy eating easier</h2></div><p>Healthy food doesn't need to be expensive, boring or complicated. Start with a few simple changes.</p></div>
-    <div class="cards three">
-      <article class="card"><div class="icon">🥦</div><h3>More plants</h3><p>Add vegetables, fruits, beans, lentils and whole grains to your everyday meals.</p></article>
-      <article class="card"><div class="icon">🥚</div><h3>Enough protein</h3><p>Include eggs, dairy, pulses, fish, chicken, tofu or other protein-rich foods you enjoy.</p></article>
-      <article class="card"><div class="icon">💧</div><h3>Stay hydrated</h3><p>Keep water nearby and make it your default drink throughout the day.</p></article>
+    <div class="heading"><div><p class="eyebrow">EXPLORE FOODS</p><h2>Healthy dishes from around the world</h2></div><p>From everyday meals to traditional recipes, discover the ingredients, food culture and potential health benefits behind each dish.</p></div>
+    <div class="food-grid">
+      <a class="food-card" href="foods/indian-dal.html"><div class="food-emoji">🍛</div><span>INDIA</span><h3>Dal & lentil dishes</h3><p>Lentils, pulses, spices and vegetables come together in countless Indian meals.</p></a>
+      <a class="food-card" href="#articles"><div class="food-emoji">🍣</div><span>JAPAN</span><h3>Japanese food</h3><p>Explore fish, soy, sea vegetables, rice and fermented foods in Japanese cuisine.</p></a>
+      <a class="food-card" href="#articles"><div class="food-emoji">🥗</div><span>MEDITERRANEAN</span><h3>Mediterranean dishes</h3><p>Discover vegetables, legumes, whole grains, herbs, nuts and olive oil.</p></a>
+      <a class="food-card" href="#articles"><div class="food-emoji">🌮</div><span>MEXICO</span><h3>Mexican food</h3><p>Learn about beans, corn, tomatoes, chillies, avocado and traditional combinations.</p></a>
+      <a class="food-card" href="#articles"><div class="food-emoji">🍲</div><span>KOREA</span><h3>Korean dishes</h3><p>Explore vegetables, legumes, rice and fermented foods such as kimchi.</p></a>
+      <a class="food-card" href="#articles"><div class="food-emoji">🥥</div><span>SOUTHEAST ASIA</span><h3>Thai & Southeast Asian food</h3><p>Fresh herbs, vegetables, legumes, rice and aromatic spices add variety and flavour.</p></a>
     </div>
   </div>
 </section>
 
-<section id="fitness" class="section soft">
-  <div class="container split">
-    <div><p class="eyebrow">FITNESS</p><h2>Movement that fits real life</h2><p>Forget the all-or-nothing approach. Walking, stretching, strength training and active hobbies all count.</p>
-      <ul class="check-list"><li><b>10–30 min</b> of walking is a great starting point.</li><li><b>2–3 days</b> of strength work can build a strong foundation.</li><li><b>Every day</b> is a chance to move a little more.</li></ul>
-      <a class="btn dark" href="#blog">See wellness tips</a>
-    </div>
-    <div class="routine"><span class="routine-label">SIMPLE DAILY ROUTINE</span><div class="routine-row"><b>Morning</b><span>☀️ Stretch + water</span></div><div class="routine-row"><b>Afternoon</b><span>🚶 Short walk</span></div><div class="routine-row"><b>Evening</b><span>🧘 Wind down</span></div></div>
-  </div>
-</section>
-
-<section id="recipes" class="section">
+<section id="countries" class="section green">
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow">RECIPES</p><h2>Healthy food you'll actually enjoy</h2></div><p>Quick ideas using familiar ingredients. Save your favourites and make healthy eating feel effortless.</p></div>
-    <div class="cards three">
-      <article class="recipe"><div class="recipe-img one">🥣</div><div class="recipe-body"><span>BREAKFAST · 10 MIN</span><h3>Fruit & yogurt bowl</h3><p>Yogurt, seasonal fruit, nuts and oats.</p></div></article>
-      <article class="recipe"><div class="recipe-img two">🍛</div><div class="recipe-body"><span>LUNCH · 25 MIN</span><h3>Easy veggie dal</h3><p>Lentils, vegetables and warming spices.</p></div></article>
-      <article class="recipe"><div class="recipe-img three">🥗</div><div class="recipe-body"><span>DINNER · 20 MIN</span><h3>Protein power salad</h3><p>Greens, chickpeas, vegetables and a simple dressing.</p></div></article>
+    <div class="heading light"><div><p class="eyebrow">BY COUNTRY</p><h2>Follow food traditions across borders</h2></div><p>Build your collection country by country. Each country page can become a library of dishes and ingredients.</p></div>
+    <div class="country-grid">
+      <div><b>🇮🇳 India</b><small>Dal • Idli • Vegetable dishes</small></div>
+      <div><b>🇯🇵 Japan</b><small>Fish • Soy • Sea vegetables</small></div>
+      <div><b>🇬🇷 Greece</b><small>Beans • Greens • Olive oil</small></div>
+      <div><b>🇲🇽 Mexico</b><small>Beans • Corn • Avocado</small></div>
+      <div><b>🇰🇷 Korea</b><small>Kimchi • Tofu • Vegetables</small></div>
+      <div><b>🌍 More countries</b><small>Your next food story can go here</small></div>
     </div>
   </div>
 </section>
 
-<section id="blog" class="section soft">
+<section id="ingredients" class="section">
   <div class="container">
-    <div class="section-head"><div><p class="eyebrow">THE BLOG</p><h2>Simple ideas for a healthier you</h2></div></div>
-    <div class="blog-grid">
-      <article class="post"><span>HEALTHY HABITS</span><h3>How to start eating healthier without changing everything</h3><p>Choose one meal, one habit and one realistic goal at a time.</p><a href="#about">Read article →</a></article>
-      <article class="post"><span>NUTRITION</span><h3>What makes a balanced plate?</h3><p>A practical way to think about vegetables, protein, grains and healthy fats.</p><a href="#about">Read article →</a></article>
-      <article class="post"><span>FITNESS</span><h3>Why a daily walk is worth it</h3><p>Walking is accessible, flexible and an easy way to add movement to your day.</p><a href="#about">Read article →</a></article>
+    <div class="heading"><div><p class="eyebrow">INGREDIENT SPOTLIGHT</p><h2>Look beyond the dish</h2></div><p>Every ingredient has its own story. Use this section to explain nutrients, traditional uses and how an ingredient fits into a balanced diet.</p></div>
+    <div class="ingredient-grid">
+      <article><div>🫘</div><h3>Lentils</h3><p>A versatile pulse that provides plant protein, fibre and several micronutrients.</p><a href="#articles">Read more →</a></article>
+      <article><div>🫒</div><h3>Olive oil</h3><p>A staple of many Mediterranean cuisines and a source of predominantly unsaturated fat.</p><a href="#articles">Read more →</a></article>
+      <article><div>🥬</div><h3>Leafy greens</h3><p>Vegetables such as spinach and other greens can contribute fibre, folate and vitamins.</p><a href="#articles">Read more →</a></article>
+      <article><div>🧄</div><h3>Garlic</h3><p>An aromatic ingredient used in cuisines worldwide and studied for a range of potential health effects.</p><a href="#articles">Read more →</a></article>
     </div>
   </div>
 </section>
 
-<section class="newsletter">
-  <div class="container newsletter-box"><div><p class="eyebrow">JOIN THE COMMUNITY</p><h2>Get healthy ideas in your inbox.</h2><p>No spam. Just practical wellness tips and easy recipes.</p></div>
-  <form id="subscribe"><input type="email" placeholder="Your email address" required><button class="btn primary" type="submit">Subscribe</button></form></div>
+<section id="articles" class="section cream">
+  <div class="container">
+    <div class="heading"><div><p class="eyebrow">FOOD STORIES</p><h2>Latest articles</h2></div><p>Your future blog library starts here. Add one article for each dish, country or ingredient you research.</p></div>
+    <div class="article-grid">
+      <article><span>INDIA • DISH</span><h3>Why dal is such an important part of Indian food</h3><p>Look at lentils, protein, fibre, spices and the many ways dal is prepared.</p><a href="foods/indian-dal.html">Read article →</a></article>
+      <article><span>INGREDIENT • SPOTLIGHT</span><h3>Lentils: the ingredient behind countless healthy meals</h3><p>Explore varieties, nutrients, cooking methods and how different cultures use them.</p><a href="foods/indian-dal.html">Read article →</a></article>
+      <article><span>COUNTRY • GUIDE</span><h3>Building a healthy-food map of the world</h3><p>A simple framework for exploring traditional foods without reducing a cuisine to a single “healthy” label.</p><a href="#about">Read article →</a></article>
+    </div>
+  </div>
 </section>
 
-<section id="about" class="section about"><div class="container narrow"><p class="eyebrow">ABOUT HEALTHY LIFE</p><h2>Health should feel achievable.</h2><p>Healthy Life is a simple wellness resource created to make everyday health information easier to understand and act on.</p><p><strong>Important:</strong> This website provides general educational information and is not a substitute for advice from a qualified healthcare professional.</p></div></section>
+<section id="about" class="section about">
+  <div class="container narrow">
+    <p class="eyebrow">ABOUT THIS WEBSITE</p>
+    <h2>Food is more than a list of nutrients.</h2>
+    <p>Healthy Life explores food through three lenses: the dish, the ingredients and the culture around them. The goal is to make food information interesting, practical and easy to understand.</p>
+    <div class="note"><b>A note on health claims:</b> A food can be nutritious without being a cure or treatment. Health benefits depend on the whole diet, portions, preparation and individual needs. Articles should be supported by reliable nutrition sources.</div>
+  </div>
+</section>
 </main>
 
-<footer><div class="container footer"><a class="logo" href="#home"><span>♥</span> Healthy Life</a><p>© 2026 Healthy Life. Made for better everyday habits.</p><div><a href="#about">About</a><a href="#home">Privacy</a></div></div></footer>
+<footer>
+  <div class="container footer"><a class="logo" href="index.html"><span>♥</span> Healthy Life</a><p>Healthy foods • Global cuisines • Ingredient stories</p><a href="#about">About</a></div>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
